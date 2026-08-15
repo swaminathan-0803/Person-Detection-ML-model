@@ -1,0 +1,5 @@
+names:
+- HEAD
+nc: 1
+train: E:\sem 5\SIH\images
+val: E:\sem 5\SIH\images
