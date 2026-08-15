@@ -1,6 +1,4 @@
 # Person-Detection-ML-model
-# Person Detection ML Model
-
 A real-time person detection system built with **YOLOv8n** and **OpenCV**. The model detects and localizes people in images, video files, and live webcam streams, drawing bounding boxes around each detected person.
 
 ## Features
